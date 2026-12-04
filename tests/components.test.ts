@@ -50,7 +50,7 @@ describe('WalletSelector', () => {
     expect(buttons.map((b) => b.text())).toEqual(['Alpha', 'Beta'])
     // Decorative icon: the wallet name is already the button's text.
     expect(w.find('img').attributes('alt')).toBe('')
-    await buttons[1].trigger('click')
+    await buttons[1]!.trigger('click')
     expect(w.emitted('select')?.[0]?.[0]).toEqual(WALLETS[1])
     expect(await axe(w.html(), opts)).toHaveNoViolations()
   })
@@ -64,7 +64,7 @@ describe('WalletSelector', () => {
     const w = mount(WalletSelector, { props: { wallets } })
     const imgs = w.findAll('img')
     expect(imgs).toHaveLength(1)
-    expect(imgs[0].attributes('src')).toBe('data:image/svg+xml;base64,PHN2Zy8+')
+    expect(imgs[0]!.attributes('src')).toBe('data:image/svg+xml;base64,PHN2Zy8+')
   })
 
   it('shows a paragraph (not a list) when no wallet is installed', async () => {

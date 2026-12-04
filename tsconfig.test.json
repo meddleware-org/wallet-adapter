@@ -1,0 +1,6 @@
+// TypeScript settings for type-checking the tests as well as the source (`npm run type-check`, through vue-tsc). Same strictness as tsconfig.json; it only widens `include`
+// to the tests, so a type error in a test, or a stub that no longer matches the SDK's client types, is found here instead of by nobody (FU-0200).
+{
+  "extends": "./tsconfig.json",
+  "include": ["src/**/*.ts", "src/**/*.d.ts", "tests/**/*.ts"]
+}

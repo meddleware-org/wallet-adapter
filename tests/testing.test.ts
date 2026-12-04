@@ -165,8 +165,8 @@ describe('installE2eWallet', () => {
     installed.push(i)
     const w = window as unknown as Record<string, () => void | string>
     expect(w.__e2eAddress).toBe(MOCK_ADDRESS)
-    expect(tool.getSuiClient('testnet')).toBe(stub)
-    expect(tool.getSuiClient('mainnet')).toBe(stub)
+    expect(tool.getSuiClient()).toBe(stub)
+    expect(tool.getSuiClient()).toBe(stub)
     // The hooks a Playwright test calls to simulate the extension being disabled and enabled mid-test.
     w.__unregisterMockWallet!()
     expect(tool.useWallet().wallets.value.map((x) => x.name)).not.toContain('Test Wallet')
@@ -208,9 +208,9 @@ describe('installE2eWallet', () => {
   })
 
   it('leaves the real client alone when told to', () => {
-    const before = tool.getSuiClient('testnet')
+    const before = tool.getSuiClient()
     installed.push(installE2eWallet({ client: null }))
-    expect(tool.getSuiClient('testnet')).toBe(before)
+    expect(tool.getSuiClient()).toBe(before)
   })
 })
 

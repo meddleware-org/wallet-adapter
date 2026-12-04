@@ -1,5 +1,5 @@
 // TypeScript settings for type-checking (`npm run type-check`, through vue-tsc). Nothing is emitted: the package ships its TypeScript source and the consuming app's
-// bundler compiles it. The tests are not part of this check (FU-0200 records the type errors that including them would surface).
+// bundler compiles it. The tests are checked too, through tsconfig.test.json (FU-0200).
 {
   "compilerOptions": {
     "target": "ESNext",

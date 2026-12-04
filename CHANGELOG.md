@@ -5,6 +5,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 
 ## [Unreleased]
 
+- `npm run type-check` now covers the tests (`tsconfig.test.json`): a type declaration for vitest-axe's `toHaveNoViolations`, array accesses in the tests asserted with `!`, and `getSuiClient()` called without the network argument it never took (FU-0200). No change to the shipped source.
+
 ## [0.0.26] - 2026-11-27
 
 - The errors for a refused or mismatched full-node address no longer repeat the address (it can carry an API key); they name the origin only.

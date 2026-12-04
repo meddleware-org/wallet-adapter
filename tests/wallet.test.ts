@@ -225,7 +225,7 @@ describe('executor include option', () => {
     const spy = vi.spyOn(client, 'executeTransaction').mockResolvedValue(failed as never)
     const out = await exec.signAndExecute({} as never, { include: { effects: true } })
     expect(out).toMatchObject({ digest: 'D1', success: false })
-    expect(spy.mock.calls[0][0]).toMatchObject({ include: { effects: true } })
+    expect(spy.mock.calls[0]![0]).toMatchObject({ include: { effects: true } })
     // The plain form still throws on the same failure.
     await expect(exec.signAndExecute({} as never)).rejects.toThrow(/failed on-chain/)
     spy.mockRestore()
