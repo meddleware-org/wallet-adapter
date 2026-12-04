@@ -3,8 +3,8 @@
 import type { AxeMatchers } from 'vitest-axe/matchers'
 
 declare module 'vitest' {
-  // The matcher on `expect(...)`.
+  /** The matcher on `expect(...)`. */
   interface Assertion extends AxeMatchers {}
-  // The matcher inside asymmetric matchers such as `expect.objectContaining`.
+  /** The matcher inside asymmetric matchers such as `expect.objectContaining`. */
   interface AsymmetricMatchersContaining extends AxeMatchers {}
 }
