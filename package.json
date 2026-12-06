@@ -44,7 +44,7 @@
   },
   "devDependencies": {
     "@meddleware/design-tokens": "^0.1.14",
-    "@meddleware/frontend-config": "^0.0.17",
+    "@meddleware/frontend-config": "^0.0.19",
     "@meddleware/ui": "^0.1.47",
     "@mysten/sui": "^2.33.1",
     "@mysten/wallet-standard": "^0.21.0",
