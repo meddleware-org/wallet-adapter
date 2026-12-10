@@ -772,12 +772,12 @@ with comments off, the script blocks transpiled, the styles compared without com
 allow-list is empty (`[]`).
 
 ### F19 — `npm run type-check` does not cover the tests
-**Severity:** Low   **Disposition:** DEFERRED (FU-0200)
+**Severity:** Low   **Disposition:** RESOLVED (2026-12-04, FU-0200: `npm run type-check` is `vue-tsc --noEmit -p tsconfig.test.json`, which covers the tests)
 **Where:** `tsconfig.json` (`"include": ["src/**/*.ts", "src/**/*.d.ts"]`), `package.json` (`type-check`), `.github/workflows/node-ci.yml`.
 **Issue:** `vue-tsc --noEmit` checks `src/` only (`--listFilesOnly` lists no file under `tests/`), so a type error in a test is found by nobody: vitest transpiles without checking types. The tests use casts to
 reach the stub client's shapes, which is where a drift between the stub and the real client would hide.
 **Impact:** a stub that no longer matches the SDK's types would still pass; the integration test is the only run against the real client and it is manual.
-**Remediation / evidence:** not changed in the documentation pass (the change needs a second tsconfig and the casts in the tests fixed). FU-0200 has the next step. CLAUDE.md's Gotchas and the CI comment say so.
+**Remediation / evidence:** Done 2026-12-04 (FU-0200): `tsconfig.test.json` adds the tests, `type-check` uses it, and the 14 errors it surfaced were fixed (a type declaration for the axe matcher, `!` on indexed test accesses, `getSuiClient()` called without an argument it never took). Verified 2026-12-10: the file and the script exist.
 
 ### F20 — A rejected URL was repeated in an error message (a configured URL can carry a credential)
 **Severity:** Low   **Disposition:** RESOLVED (2026-11-26, unreleased)

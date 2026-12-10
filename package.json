@@ -1,6 +1,6 @@
 {
   "name": "@meddleware/wallet-adapter",
-  "version": "0.0.26",
+  "version": "0.0.27",
   "description": "Shared Sui wallet adapter for Meddleware Vue 3 apps: a module-singleton wallet-standard composable (connect/disconnect, personal-message signing, transaction executor) so multiple tool views can share one wallet connection.",
   "author": "Meddleware <dev@meddleware.co.uk>",
   "license": "0BSD",
@@ -36,18 +36,18 @@
     "lint:html": "html-validate \"src/**/*.vue\""
   },
   "peerDependencies": {
-    "@meddleware/design-tokens": "^0.1.14",
-    "@meddleware/ui": "^0.1.47",
-    "@mysten/sui": "^2.33.1",
-    "@mysten/wallet-standard": ">=0.21.0 <0.22",
+    "@meddleware/design-tokens": "^0.1.17",
+    "@meddleware/ui": "^0.1.50",
+    "@mysten/sui": "^3.1.1",
+    "@mysten/wallet-standard": "^0.22.4",
     "vue": "^3.5.0"
   },
   "devDependencies": {
-    "@meddleware/design-tokens": "^0.1.14",
-    "@meddleware/frontend-config": "^0.0.19",
-    "@meddleware/ui": "^0.1.47",
-    "@mysten/sui": "^2.33.1",
-    "@mysten/wallet-standard": "^0.21.0",
+    "@meddleware/design-tokens": "^0.1.17",
+    "@meddleware/frontend-config": "^0.0.20",
+    "@meddleware/ui": "^0.1.50",
+    "@mysten/sui": "^3.1.1",
+    "@mysten/wallet-standard": "^0.22.4",
     "@types/node": "~26.6.5",
     "@vitejs/plugin-vue": "^6.0.9",
     "@vue/eslint-config-typescript": "^14.9.0",
@@ -78,7 +78,7 @@
     "extends @meddleware/frontend-config/browserslist-config"
   ],
   "dependencies": {
-    "@meddleware/web-utils": "^0.0.5"
+    "@meddleware/web-utils": "^0.0.6"
   },
   "overrides": {
     "js-beautify": {

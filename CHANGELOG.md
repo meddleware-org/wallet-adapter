@@ -5,6 +5,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 
 ## [Unreleased]
 
+## [0.0.27] - 2026-12-10
+
 - `npm run type-check` now covers the tests (`tsconfig.test.json`): a type declaration for vitest-axe's `toHaveNoViolations`, array accesses in the tests asserted with `!`, and `getSuiClient()` called without the network argument it never took (FU-0200). No change to the shipped source.
 
 ## [0.0.26] - 2026-11-27
